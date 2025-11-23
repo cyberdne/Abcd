@@ -1,0 +1,11 @@
+{
+  "bot": {
+    "buttonStyle": "modern",
+    "notificationStyle": "emoji",
+    "menuLayout": "grid"
+  },
+  "metadata": {
+    "lastUpdated": "2025-11-23T22:54:16.237Z",
+    "version": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "advanced-telegram-bot",
+  "version": "1.0.0",
+  "description": "Advanced, full-stack, and scalable Telegram bot for Termux Android 2025",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "termux",
+    "android"
+  ],
+  "author": "Abcdefgusthm",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "telegraf": "^4.15.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

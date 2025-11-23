@@ -1,0 +1,101 @@
+{
+  "common": {
+    "back": "رجوع",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "delete": "حذف",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "enable": "تفعيل",
+    "disable": "تعطيل",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ. يرجى المحاولة مرة أخرى.",
+    "success": "تم بنجاح!",
+    "notFound": "غير موجود"
+  },
+  "menu": {
+    "mainMenu": "القائمة الرئيسية",
+    "welcome": "مرحباً، {{name}}!",
+    "chooseOption": "اختر خياراً من القائمة أدناه:",
+    "yourRole": "دورك: {{role}}"
+  },
+  "profile": {
+    "title": "ملفك الشخصي",
+    "username": "اسم المستخدم",
+    "name": "الاسم",
+    "userId": "معرف المستخدم",
+    "role": "الدور",
+    "language": "اللغة",
+    "joined": "تاريخ الانضمام",
+    "lastActive": "آخر نشاط",
+    "editProfile": "تعديل الملف الشخصي",
+    "changeLanguage": "تغيير اللغة",
+    "nameUpdated": "تم تحديث الاسم بنجاح!"
+  },
+  "language": {
+    "title": "إعدادات اللغة",
+    "currentLanguage": "اللغة الحالية",
+    "selectLanguage": "اختر لغتك المفضلة:",
+    "languageChanged": "تم تغيير اللغة إلى {{language}}!"
+  },
+  "prayer": {
+    "title": "مواقيت الصلاة",
+    "description": "الوصول إلى مواقيت الصلاة والإعدادات ذات الصلة",
+    "todayPrayer": "مواقيت الصلاة اليوم",
+    "location": "الموقع",
+    "notifications": "إعدادات الإشعارات",
+    "settings": "إعدادات الصلاة",
+    "method": "طريقة الحساب",
+    "setLocation": "تحديد موقعك",
+    "shareLocation": "يرجى مشاركة موقعك للحصول على مواقيت صلاة دقيقة.",
+    "locationSet": "تم تعيين الموقع إلى: {{location}}",
+    "notificationStatus": "الحالة",
+    "notifyBefore": "التنبيه قبل",
+    "selectedPrayers": "الصلوات المحددة",
+    "prayers": {
+      "fajr": "الفجر",
+      "dhuhr": "الظهر",
+      "asr": "العصر",
+      "maghrib": "المغرب",
+      "isha": "العشاء"
+    },
+    "reminder": "تذكير بصلاة {{prayer}}",
+    "approachingTime": "اقترب وقت صلاة {{prayer}}: {{time}} (خلال {{minutes}} دقيقة)"
+  },
+  "admin": {
+    "title": "لوحة الإدارة",
+    "description": "الوصول إلى الوظائف الإدارية",
+    "broadcast": "إرسال رسالة جماعية",
+    "userManagement": "إدارة المستخدمين",
+    "botStatus": "حالة البوت",
+    "updateBot": "تحديث البوت",
+    "rateLimit": "حدود الاستخدام",
+    "featureManager": "إدارة الميزات"
+  },
+  "help": {
+    "title": "المساعدة والمعلومات",
+    "description": "الحصول على مساعدة في استخدام البوت",
+    "commands": "قائمة الأوامر",
+    "faq": "الأسئلة الشائعة",
+    "howto": "كيفية الاستخدام",
+    "contact": "اتصل بالدعم"
+  },
+  "broadcast": {
+    "title": "إرسال رسالة جماعية",
+    "description": "إرسال رسالة لجميع مستخدمي البوت.",
+    "chooseType": "اختر نوع الرسالة الجماعية:",
+    "text": "رسالة نصية",
+    "photo": "رسالة بصورة",
+    "video": "رسالة بفيديو",
+    "preview": "معاينة الرسالة الجماعية",
+    "confirmSend": "تأكيد إرسال هذه الرسالة الجماعية لجميع المستخدمين؟",
+    "sending": "جاري إرسال الرسالة إلى {{count}} مستخدم...",
+    "completed": "اكتمل الإرسال الجماعي",
+    "sentCount": "تم الإرسال إلى {{success}} من أصل {{total}} مستخدم.",
+    "allSuccess": "تم إرسال جميع الرسائل بنجاح!",
+    "failed": "فشل: {{count}}",
+    "cancelled": "تم إلغاء الإرسال الجماعي."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "common": {
+    "back": "Kembali",
+    "cancel": "Batal",
+    "confirm": "Konfirmasi",
+    "delete": "Hapus",
+    "save": "Simpan",
+    "edit": "Edit",
+    "add": "Tambah",
+    "remove": "Hapus",
+    "enable": "Aktifkan",
+    "disable": "Nonaktifkan",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan. Silakan coba lagi.",
+    "success": "Berhasil!",
+    "notFound": "Tidak ditemukan"
+  },
+  "menu": {
+    "mainMenu": "Menu Utama",
+    "welcome": "Selamat datang, {{name}}!",
+    "chooseOption": "Pilih opsi dari menu di bawah:",
+    "yourRole": "Peran Anda: {{role}}"
+  },
+  "profile": {
+    "title": "Profil Anda",
+    "username": "Nama pengguna",
+    "name": "Nama",
+    "userId": "ID Pengguna",
+    "role": "Peran",
+    "language": "Bahasa",
+    "joined": "Bergabung",
+    "lastActive": "Terakhir Aktif",
+    "editProfile": "Edit Profil",
+    "changeLanguage": "Ubah Bahasa",
+    "nameUpdated": "Nama berhasil diperbarui!"
+  },
+  "language": {
+    "title": "Pengaturan Bahasa",
+    "currentLanguage": "Bahasa saat ini",
+    "selectLanguage": "Pilih bahasa yang Anda inginkan:",
+    "languageChanged": "Bahasa diubah ke {{language}}!"
+  },
+  "prayer": {
+    "title": "Waktu Sholat",
+    "description": "Akses waktu sholat dan pengaturan terkait",
+    "todayPrayer": "Jadwal Sholat Hari Ini",
+    "location": "Lokasi",
+    "notifications": "Pengaturan Notifikasi",
+    "settings": "Pengaturan Sholat",
+    "method": "Metode Perhitungan",
+    "setLocation": "Atur Lokasi Anda",
+    "shareLocation": "Silakan bagikan lokasi Anda untuk mendapatkan waktu sholat yang akurat.",
+    "locationSet": "Lokasi diatur ke: {{location}}",
+    "notificationStatus": "Status",
+    "notifyBefore": "Notifikasi Sebelum",
+    "selectedPrayers": "Sholat yang Dipilih",
+    "prayers": {
+      "fajr": "Subuh",
+      "dhuhr": "Dzuhur",
+      "asr": "Ashar",
+      "maghrib": "Maghrib",
+      "isha": "Isya"
+    },
+    "reminder": "Pengingat Sholat {{prayer}}",
+    "approachingTime": "Waktu sholat {{prayer}} akan segera tiba: {{time}} (dalam {{minutes}} menit)"
+  },
+  "admin": {
+    "title": "Panel Admin",
+    "description": "Akses fungsi administratif",
+    "broadcast": "Siaran Pesan",
+    "userManagement": "Manajemen Pengguna",
+    "botStatus": "Status Bot",
+    "updateBot": "Perbarui Bot",
+    "rateLimit": "Batas Rate",
+    "featureManager": "Pengelola Fitur"
+  },
+  "help": {
+    "title": "Bantuan & Informasi",
+    "description": "Dapatkan bantuan menggunakan bot",
+    "commands": "Daftar Perintah",
+    "faq": "FAQ",
+    "howto": "Cara Penggunaan",
+    "contact": "Hubungi Dukungan"
+  },
+  "broadcast": {
+    "title": "Siaran Pesan",
+    "description": "Kirim pesan ke semua pengguna bot.",
+    "chooseType": "Pilih jenis siaran:",
+    "text": "Siaran Teks",
+    "photo": "Siaran Foto",
+    "video": "Siaran Video",
+    "preview": "Pratinjau Siaran",
+    "confirmSend": "Konfirmasi mengirim siaran ini ke semua pengguna?",
+    "sending": "Mengirim pesan ke {{count}} pengguna...",
+    "completed": "Siaran Selesai",
+    "sentCount": "Terkirim ke {{success}} dari {{total}} pengguna.",
+    "allSuccess": "Semua pesan berhasil dikirim!",
+    "failed": "Gagal: {{count}}",
+    "cancelled": "Siaran dibatalkan."
+  }
+}

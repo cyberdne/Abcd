@@ -1,0 +1,101 @@
+{
+  "common": {
+    "back": "Back",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "save": "Save",
+    "edit": "Edit",
+    "add": "Add",
+    "remove": "Remove",
+    "enable": "Enable",
+    "disable": "Disable",
+    "loading": "Loading...",
+    "error": "An error occurred. Please try again.",
+    "success": "Success!",
+    "notFound": "Not found"
+  },
+  "menu": {
+    "mainMenu": "Main Menu",
+    "welcome": "Welcome, {{name}}!",
+    "chooseOption": "Choose an option from the menu below:",
+    "yourRole": "Your role: {{role}}"
+  },
+  "profile": {
+    "title": "Your Profile",
+    "username": "Username",
+    "name": "Name",
+    "userId": "User ID",
+    "role": "Role",
+    "language": "Language",
+    "joined": "Joined",
+    "lastActive": "Last Active",
+    "editProfile": "Edit Profile",
+    "changeLanguage": "Change Language",
+    "nameUpdated": "Name updated successfully!"
+  },
+  "language": {
+    "title": "Language Settings",
+    "currentLanguage": "Current language",
+    "selectLanguage": "Select your preferred language:",
+    "languageChanged": "Language changed to {{language}}!"
+  },
+  "prayer": {
+    "title": "Prayer Times",
+    "description": "Access prayer times and related settings",
+    "todayPrayer": "Today's Prayer Times",
+    "location": "Location",
+    "notifications": "Notification Settings",
+    "settings": "Prayer Settings",
+    "method": "Calculation Method",
+    "setLocation": "Set Your Location",
+    "shareLocation": "Please share your location to get accurate prayer times.",
+    "locationSet": "Location set to: {{location}}",
+    "notificationStatus": "Status",
+    "notifyBefore": "Notify Before",
+    "selectedPrayers": "Selected Prayers",
+    "prayers": {
+      "fajr": "Fajr",
+      "dhuhr": "Dhuhr",
+      "asr": "Asr",
+      "maghrib": "Maghrib",
+      "isha": "Isha"
+    },
+    "reminder": "{{prayer}} Prayer Reminder",
+    "approachingTime": "{{prayer}} prayer time is approaching: {{time}} (in {{minutes}} minutes)"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "description": "Access administrative functions",
+    "broadcast": "Broadcast Message",
+    "userManagement": "User Management",
+    "botStatus": "Bot Status",
+    "updateBot": "Update Bot",
+    "rateLimit": "Rate Limits",
+    "featureManager": "Feature Manager"
+  },
+  "help": {
+    "title": "Help & Information",
+    "description": "Get help with using the bot",
+    "commands": "Commands List",
+    "faq": "FAQ",
+    "howto": "How to Use",
+    "contact": "Contact Support"
+  },
+  "broadcast": {
+    "title": "Broadcast Message",
+    "description": "Send a message to all users of the bot.",
+    "chooseType": "Choose broadcast type:",
+    "text": "Text Broadcast",
+    "photo": "Photo Broadcast",
+    "video": "Video Broadcast",
+    "preview": "Broadcast Preview",
+    "confirmSend": "Confirm sending this broadcast to all users?",
+    "sending": "Broadcasting message to {{count}} users...",
+    "completed": "Broadcast Completed",
+    "sentCount": "Sent to {{success}} out of {{total}} users.",
+    "allSuccess": "All messages sent successfully!",
+    "failed": "Failed: {{count}}",
+    "cancelled": "Broadcast cancelled."
+  }
+}
